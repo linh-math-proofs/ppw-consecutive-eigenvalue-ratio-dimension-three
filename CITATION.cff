@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this work or its formalization, please cite it as below."
+title: "The Payne–Pólya–Weinberger Conjecture for Consecutive Dirichlet Eigenvalue Ratios in Dimension Three"
+version: "1.0.0"
+type: software
+authors:
+  - given-names: "Linh V. H."
+    family-names: "Le"
+    orcid: "https://orcid.org/0009-0009-4743-5806"
+abstract: "Payne, Pólya and Weinberger conjectured that for every bounded open set Ω ⊂ ℝ^d and every m ≥ 1 the ratio λ_m+1(Ω)/λ_m(Ω) of consecutive Dirichlet eigenvalues is at most j_d/2,1^2/j_d/2−1,1^2, the value of λ_2/λ_1 for a ball. The cases m ≤ 4 are known in every dimension, and Huang, Song, Zhou and Zou settled the planar case for all m. We prove the conjecture in dimension three for every m ≥ 1, and characterize equality exactly: it holds if and only if Ω splits off a ball whose ground state lies in H_0^1(Ω), while the rest of Ω contributes exactly m − 1 eigenvalues up to the ball's first eigenvalue and none in the following gap. In particular the inequality is strict for connected Ω and m ≥ 2. The proof replaces the complex structure of the planar argument by quaternions: a degree argument on S^3 yields a common centre for quaternion-valued Ashbaugh–Benguria trial fields, and a spin–orbit sector lemma reduces everything to three radial inequalities proved by partial fractions."
+license: "Apache-2.0"
+repository-code: "https://github.com/linh-math-proofs/ppw-consecutive-eigenvalue-ratio-dimension-three"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25553818"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25553818"
+    description: "Zenodo Concept DOI (always resolves to the latest version)"
+keywords:
+  - "mathematics"
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "Payne–Pólya–Weinberger conjecture"
+  - "ratios of consecutive eigenvalues"
+  - "Dirichlet Laplacian"
+  - "isoperimetric inequality"
+  - "quaternions"
+  - "spherical Bessel functions"
+references:
+  - type: article
+    title: "On the planar Payne-Pólya-Weinberger conjecture for ratios of consecutive Dirichlet eigenvalues"
+    authors:
+      - given-names: "Long-Han"
+        family-names: "Huang"
+      - given-names: "Zhen"
+        family-names: "Song"
+      - given-names: "Yuxuan"
+        family-names: "Zhou"
+      - given-names: "Wenming"
+        family-names: "Zou"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2611.40467"
+        description: "arXiv identifier of the source problem"
+    url: "https://arxiv.org/abs/2611.40467"
