@@ -3,12 +3,13 @@
 - **Author:** Linh V. H. Le (`Unaffiliated, USA`, ORCID `0009-0009-4743-5806`)
 - **Repository:** <https://github.com/linh-math-proofs/ppw-consecutive-eigenvalue-ratio-dimension-three>
 - **Source problem:** arXiv:2611.40467
+- **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25553818>
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
 ## Abstract
 
-Payne, P\'olya and Weinberger conjectured that for every bounded open set $\Omega\subset\R^d$ and every $m\ge1$ the ratio $\lambda_{m+1}(\Omega)/\lambda_m(\Omega)$ of consecutive Dirichlet eigenvalues is at most $j_{d/2,1}^2/j_{d/2-1,1}^2$, the value of $\lambda_2/\lambda_1$ for a ball. The cases $m\le4$ are known in every dimension, and Huang, Song, Zhou and Zou settled the planar case for all $m$. We prove the conjecture in dimension three for every $m\ge1$, and we characterize equality exactly: it holds if and only if $\Omega$ splits off a ball whose ground state lies in $H_0^1(\Omega)$, while the rest of $\Omega$ contributes exactly $m-1$ eigenvalues up to the ball's first eigenvalue and none in the following gap. In particular the inequality is strict for connected $\Omega$ and $m\ge2$. The proof replaces the complex structure of the planar argument by quaternions: a degree argument on $S^3$ yields a common centre for quaternion-valued Ashbaugh--Benguria trial fields, and a spin--orbit sector lemma reduces everything to three radial inequalities proved by partial fractions.
+Payne, P\'olya and Weinberger conjectured that for every bounded open set $\Omega\subset\R^d$ and every $m\ge1$ the ratio $\lambda_{m+1}(\Omega)/\lambda_m(\Omega)$ of consecutive Dirichlet eigenvalues is at most $j_{d/2,1}^2/j_{d/2-1,1}^2$, the value of $\lambda_2/\lambda_1$ for a ball. The cases $m\le4$ are known in every dimension, and Huang, Song, Zhou and Zou settled the planar case for all $m$. We prove the conjecture in dimension three for every $m\ge1$ and characterize equality: it holds if and only if $\Omega$ splits off a ball whose ground state lies in $H_0^1(\Omega)$, while the rest of $\Omega$ contributes exactly $m-1$ eigenvalues up to the ball's first eigenvalue and none in the following gap. In particular the inequality is strict for connected $\Omega$ and $m\ge2$. The proof replaces the complex structure of the planar argument by quaternions: a degree argument on $S^3$ yields a common centre for quaternion-valued Ashbaugh--Benguria trial fields, and a spin--orbit sector lemma reduces everything to three radial inequalities proved by partial fractions.
 
 ## Introduction
 
@@ -45,7 +46,7 @@ In $\R^3$ we use quaternions: for $U=u+\bv$, with $u\in E_m$ and $\bv\in E_m^3$,
 
 An exact energy identity (Lemma~(lem:energy)) writes the energy of $Z$ as that of $U$ minus a remainder form $R_A$ and a spin--orbit term $\cS_A$. A degree argument for maps $S^3\to GL_{4m}(\R)$ produces a centre at which all $4m$ orthogonality conditions hold (Theorem~(thm:centre)). The proof then reduces to the four-function inequality $R_A(U)+\cS_A(U)+\theta\,q_{\pi^2}(\bv)\ge0$ for $\bv\perp\phi_A$, with $\theta=\frac34$ (Theorem~(thm:four)).
 
-The $\theta$-term is free: the final chain (eq:chain) only needs $q_{\pi^2}(u)+(1+\theta)q_{\pi^2}(\bv)\le0$, and $q_{\pi^2}\le0$ on all of $E_m$. It is also needed: on sectors $\ell\ge3$ the scalar part can absorb only a spin--orbit weight $\alpha<\ell$ (Section~(sec:four)), and the remaining loss of the vector part is paid by the angular energy $\theta\,\ell(\ell+1)/r^2$ that $\theta q_{\pi^2}(\bv)$ contributes.
+The $\theta$-term is free: with $q_\tau(f):=\int(|\nabla f|^2-\tau|f|^2)\,dx$, the final chain (eq:chain) only needs $q_{\pi^2}(u)+(1+\theta)q_{\pi^2}(\bv)\le0$, and $q_{\pi^2}\le0$ on all of $E_m$. It is also needed in our argument: on sectors $\ell\ge3$ our bound for the scalar part absorbs only a spin--orbit weight $\alpha<\ell$ (Section~(sec:four)), and the remaining loss of the vector part is paid by the angular energy $\theta\,\ell(\ell+1)/r^2$ that $\theta q_{\pi^2}(\bv)$ contributes.
 
 The constraint $\bv\perp\phi_A$ is needed as well, because $R_A+\theta q_{\pi^2}$ vanishes at the ball ground state $\phi_A$, so without it the radial sector of $\bv$ is not controlled.
 
@@ -354,7 +355,7 @@ We fix the constants
 \alpha_\ell:=\min\{\ell,\tfrac83\},\qquad\beta_\ell:=\frac{c_\ell}{\alpha_\ell}-1,
 \]
 so that $(\alpha_\ell,\beta_\ell)=(1,1)$, $(2,2)$ and $(\frac83,\frac38c_\ell-1)$ for $\ell=1$, $\ell=2$ and $\ell\ge3$.
-For $\ell=1,2$ the choice $\alpha_\ell=\ell$ is the largest one Lemma~(lem:sector) allows. For $\ell\ge3$ the scalar part cannot afford $\alpha=\ell$, since $\inf\Gamma_\ell=\frac{2D}3<6$, so the weight is capped at $\frac83$ and the vector part, through the term $\theta q_{\pi^2}(\bv)$, absorbs the larger $\beta_\ell$. We introduce the three radial forms
+For $\ell=1,2$ the choice $\alpha_\ell=\ell$ is the largest one Lemma~(lem:sector) allows. For $\ell\ge3$ the weight $\alpha=\ell$ is out of reach. The bound (eq:F-lb) below would need $\Gamma_\ell>2\ell\ge6$ near $r=1$, where $\Gamma_\ell(1^-)=\frac{2D}3<6$; and for $\ell\ge5$ inequality (it:F) itself would fail, since outside $B_1$ the form reduces to $\int_1^\infty(d_0r^2-2-2\ell)z^2\,dr$ and $d_0<2\ell+2$. We therefore cap the weight at $\frac83=\frac2\theta$, the least value for which $m_\ell\ge0$ for all $\ell\ge3$ in Proposition~(prop:reduction), and the vector part, through the term $\theta q_{\pi^2}(\bv)$, absorbs the larger $\beta_\ell$. We introduce the three radial forms
 \begin{align*}
 \sJ(h)&:=\sR_0(h)+\theta\sQ_0(h)&&(h\in\cP_0),\\
 \sF_\ell(z)&:=\sR_\ell(z)-2\alpha_\ell\int_0^\infty Wz^2\,dr&&(z\in\cP_\ell,\ \ell\ge1),\\
@@ -463,11 +464,11 @@ Let $k\in\cP_1\setminus\{0\}$. By (eq:F-lb) with $\ell=1$,
 \begin{equation}
 \sV(k)\ge\int_0^1W(\Gamma_1-2)k^2\,dr+\int_1^\infty(d_0r^2-4)k^2\,dr+\theta\int_0^\infty\big[k'^2r^2+(2-\pi^2r^2)k^2\big]dr.
 \end{equation}
-The last integral is negative in general, and we bound it below by Lemma~(lem:picone). Inside the unit ball the natural comparison function is $\phi_1$, whose Picone potential cancels the integrand exactly. Outside, we continue it by a function whose logarithmic derivative matches $\phi_1'(1)/\phi_1(1)=1-\varepsilon_1(1)=-2$ (Lemma~(lem:pf)(b)) and which decays fast enough that the resulting potential is dominated by $d_0r^2-4$:
+The last integral is negative in general, and we bound it below by Lemma~(lem:picone). Inside the unit ball the natural comparison function is $\phi_1$, whose Picone potential cancels the integrand exactly. Outside, we continue it by $\phi_1(1)\,r^{-a}e^{-b(r-1)}$ with $a+b=2$, so that the logarithmic derivative matches $\phi_1'(1)/\phi_1(1)=1-\varepsilon_1(1)=-2$ (Lemma~(lem:pf)(b)). For this continuation $-(r^2h')'/h=(a-a^2)+2b(1-a)r-b^2r^2$ on $(1,\infty)$. The rate $b$ must be large enough that the resulting exterior potential is positive at $r=1$, which needs $b>\pi^2-(d_0-4)/\theta\approx1.44$, but small enough that the tail $-\theta(\pi^2+b^2)r^2$ stays below $d_0r^2$, which needs $b^2<d_0/\theta-\pi^2\approx3.89$. We take $b=\frac74$ and $a=\frac14$:
 \[
 h_*(r):=\begin{cases}\phi_1(r)=j_1(\pi r),&0<r\le1,\\[2pt]\phi_1(1)\,r^{-1/4}e^{-\frac74(r-1)},&r\ge1.\end{cases}
 \]
-The function $h_*$ is positive (Lemma~(lem:zeros)) and $C^1$, since the right-hand logarithmic derivative at $1$ is $-\frac14-\frac74=-2$, and $rh_*'/h_*=\Lambda_1\to1$ at $0$. By (eq:bessel-ode), $-(r^2h_*')'/h_*=\pi^2r^2-2$ on $(0,1)$, and a direct computation gives $-(r^2h_*')'/h_*=-\frac{49}{16}r^2+\frac{21}8r+\frac3{16}$ on $(1,\infty)$. Hence the interior contribution vanishes exactly and
+The function $h_*$ is positive (Lemma~(lem:zeros)) and $C^1$, since the right-hand logarithmic derivative at $1$ is $-\frac14-\frac74=-2$, and $rh_*'/h_*=\Lambda_1\to1$ at $0$. By (eq:bessel-ode), $-(r^2h_*')'/h_*=\pi^2r^2-2$ on $(0,1)$, and with $a=\frac14$, $b=\frac74$ the formula above gives $-(r^2h_*')'/h_*=-\frac{49}{16}r^2+\frac{21}8r+\frac3{16}$ on $(1,\infty)$. Hence the interior contribution vanishes exactly and
 \[
 \theta\int_0^\infty\big[k'^2r^2+(2-\pi^2r^2)k^2\big]dr\ge\theta\int_1^\infty\Big[-\Big(\pi^2+\frac{49}{16}\Big)r^2+\frac{21}8r+\frac{35}{16}\Big]k^2\,dr.
 \]
@@ -500,7 +501,7 @@ Combining (eq:neumann) with (eq:far-from-const),
 which is positive by $6\nu^2>\pi^4$ in (eq:numerics) unless $h=0$ on $(0,1)$. Both lower bounds are positive unless $h=0$ a.e. This completes the proof of Theorem~(thm:radial), and hence of Theorem~(thm:four).
 
 **Remark.** 
-The value $\theta=\frac34$ lies in a narrow window. The reduction in Proposition~(prop:reduction) needs $\alpha_\ell\ge\frac2\theta$ for large $\ell$ (so that $m_\ell\ge0$), and (it:F) for $\ell\ge3$ needs $2\alpha_\ell<\frac{2D}3$; together these force $\theta>\frac6D\approx0.721$. The exterior estimate in the proof of (it:V) works up to $\theta\approx0.78$, and the proof of (it:I0) needs $\theta<D/\pi^2\approx0.843$.
+The value $\theta=\frac34$ lies in a narrow window. The reduction in Proposition~(prop:reduction) needs $\alpha_\ell\ge\frac2\theta$ for large $\ell$ (so that $m_\ell\ge0$), and the bound (eq:F-lb) used for (it:F) with $\ell\ge3$ needs $2\alpha_\ell<\frac{2D}3$; together these force $\theta>\frac6D\approx0.721$ for the present argument. The exterior estimate in the proof of (it:V) works up to $\theta\approx0.78$, and the proof of (it:I0) needs $\theta<D/\pi^2\approx0.843$.
 
 ## Proof of Theorem~(thm:main
 )
@@ -556,7 +557,7 @@ The common-centre trial-function method goes back to Weinberger~\cite{Wei56} and
 
 ## Verification and Acknowledgments
 
-The language models Claude Fable 5.2, Claude Opus 5.5, and Gemini 4 Carbon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. The proof is not computer-assisted. Scripts that independently cross-check its identities and numerical inequalities (exact symbolic algebra, high-precision and interval arithmetic, and finite-element spectra) are archived at <https://doi.org/10.5281/zenodo.25553818>.
+The language models Claude Fable 5.2, Claude Opus 5.5, and Gemini 4 Carbon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. The proof is not computer-assisted. Its identities and numerical inequalities were independently cross-checked by exact symbolic algebra, high-precision and interval arithmetic, and finite-element spectra; no step of the proof depends on these checks. This note is archived at <https://doi.org/10.5281/zenodo.25553818>.
 
 ## References
 
