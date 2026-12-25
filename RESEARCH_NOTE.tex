@@ -45,7 +45,7 @@
 \begin{document}
 
 \begin{abstract}
-Payne, P\'olya and Weinberger conjectured that for every bounded open set $\Omega\subset\R^d$ and every $m\ge1$ the ratio $\lambda_{m+1}(\Omega)/\lambda_m(\Omega)$ of consecutive Dirichlet eigenvalues is at most $j_{d/2,1}^2/j_{d/2-1,1}^2$, the value of $\lambda_2/\lambda_1$ for a ball. The cases $m\le4$ are known in every dimension, and Huang, Song, Zhou and Zou settled the planar case for all $m$. We prove the conjecture in dimension three for every $m\ge1$ and characterize equality: it holds if and only if $\Omega$ splits off a ball whose ground state lies in $H_0^1(\Omega)$, while the rest of $\Omega$ contributes exactly $m-1$ eigenvalues up to the ball's first eigenvalue and none in the following gap. In particular the inequality is strict for connected $\Omega$ and $m\ge2$. The proof replaces the complex structure of the planar argument by quaternions: a degree argument on $S^3$ yields a common centre for quaternion-valued Ashbaugh--Benguria trial fields, and a spin--orbit sector lemma reduces everything to three radial inequalities proved by partial fractions.
+Payne, P\'olya and Weinberger conjectured that for every bounded open set $\Omega\subset\R^d$ and $m\ge1$, $\lambda_{m+1}(\Omega)/\lambda_m(\Omega)\le j_{d/2,1}^2/j_{d/2-1,1}^2$, the ratio $\lambda_2/\lambda_1$ of a ball. The cases $m\le4$ are known in all dimensions, Huang, Song, Zhou and Zou settled $d=2$, and Badalov (2026) previously announced $d=3$ for all $m$ via an interval certificate. We give an independent, purely analytic proof for $d=3$ and every $m\ge1$, and characterize equality: it holds if and only if $\Omega$ splits off a ball whose ground state lies in $H_0^1(\Omega)$, while the complement has $m-1$ eigenvalues up to the ball's first eigenvalue and none in the following gap. In particular, equality fails for connected $\Omega$ and $m\ge2$. Our proof replaces complex numbers by quaternions: a degree argument on $S^3$ yields a common centre for Ashbaugh--Benguria trial fields, and a spin--orbit sector lemma reduces everything to three radial inequalities proved by partial fractions.
 \end{abstract}
 
 \maketitle
@@ -56,7 +56,7 @@ Let $\Omega\subset\R^d$ be a nonempty bounded open set and let $0<\lambda_1(\Ome
 \begin{equation}\label{eq:ppw}
 \frac{\lambda_{m+1}(\Omega)}{\lambda_m(\Omega)}\le\frac{j_{d/2,1}^2}{j_{d/2-1,1}^2},
 \end{equation}
-the ratio $\lambda_2/\lambda_1$ of a ball. Ashbaugh and Benguria proved \eqref{eq:ppw} for $m=1$ in all dimensions~\cite{AB91bull,AB92ann,AB92cmp}, and, with a nodal-domain argument, for $m=2$ and $m=3$~\cite{AB91duke,AB93edin}. Song and Zhang~\cite{SZ26} proved the case $m=4$ in all dimensions, and Huang, Song, Zhou and Zou~\cite{HSZZ26} proved \eqref{eq:ppw} for planar sets and every $m\ge1$ (their Theorem~1.2; the $d$-dimensional statement \eqref{eq:ppw} is their Conjecture~1.1). For $d\ge3$ and $m\ge5$ the conjecture remained open. We settle it for $d=3$.
+the ratio $\lambda_2/\lambda_1$ of a ball. Ashbaugh and Benguria proved \eqref{eq:ppw} for $m=1$ in all dimensions~\cite{AB91bull,AB92ann,AB92cmp}, and, with a nodal-domain argument, for $m=2$ and $m=3$~\cite{AB91duke,AB93edin}. Song and Zhang~\cite{SZ26} proved the case $m=4$ in all dimensions, and Huang, Song, Zhou and Zou~\cite{HSZZ26} proved \eqref{eq:ppw} for planar sets and every $m\ge1$ (their Theorem~1.2; the $d$-dimensional statement \eqref{eq:ppw} is their Conjecture~1.1). In dimension three, Badalov~\cite{Bad26} (released December~3, 2026, and listed as \href{https://aixiv.online/abs/2612.06107}{aiXiv:2612.06107} on December~17, 2026) previously stated \eqref{eq:ppw} for every $m\ge1$, sharpness at each index (including as a supremum over smooth connected domains), and strict inequality for connected domains when $m\ge2$; according to its public record, that proof uses a finite-dimensional Pauli compression for the common centre and an exact interval certificate for three radial form inequalities. We present an independent, purely analytic proof for $d=3$ and every $m\ge1$, together with a necessary-and-sufficient splitting characterization of equality for arbitrary bounded open sets.
 
 In dimension three, $j_{1/2,1}=\pi$ and $j_{3/2,1}=\nu$, the first positive root of $\tan x=x$.
 
@@ -73,6 +73,8 @@ Equality holds if and only if there is an open ball $\mathcal B\subset\R^3$ such
 \end{enumerate}
 In that case $\lambda_m(\Omega)=\lambda_1(\mathcal B)$ and $\lambda_{m+1}(\Omega)=\lambda_2(\mathcal B)$. In particular, the inequality is strict if $\Omega$ is connected and $m\ge2$, and it is an equality for $m$ disjoint congruent balls.
 \end{theorem}
+
+The inequality in Theorem~\ref{thm:main} and strictness for connected $\Omega$ with $m\ge2$ were previously stated by Badalov~\cite{Bad26}; conditions~\ref{it:a}--\ref{it:c} give our explicit necessary-and-sufficient characterization of equality for arbitrary bounded open sets.
 
 Condition~\ref{it:b} holds if and only if $\mathcal B\setminus\Omega$ has zero capacity (for instance if $\mathcal B\subset\Omega$), by the Havin--Bagby characterization of $H_0^1(\Omega)$~\cite[Thm.~9.1.3]{AH96}, since the zero-extended ground state of $\mathcal B$ is continuous and positive on $\mathcal B$. We do not use this reformulation.
 
@@ -601,6 +603,8 @@ Subtracting \eqref{eq:weak-omega} from \eqref{eq:weak-ball} gives $\int_{\partia
 \subsection*{Credits}
 The common-centre trial-function method goes back to Weinberger~\cite{Wei56} and Ashbaugh and Benguria~\cite{AB92ann}, who introduced the multiplier $g$ and the partial fraction treatment of $g'/g$. The following ingredients come from Huang, Song, Zhou and Zou~\cite{HSZZ26}, whose complex structure we replace by the quaternions: the multi-eigenfunction common-centre strategy, the splitting of the trial field into a part orthogonal to $\phi_A$ and a free part, the function $\delta$ and its convexity, the overlap step in the proof of \ref{it:I0}, the use of $q_{\pi^2}(u)=0$ in the equality case, the reduction of $\ell\ge3$ to $\ell=3$, and the $C^1$-glued comparison function. Lemma~\ref{lem:sector} with $\alpha=\ell$ parallels their decoupling for $\ell=1,2$.
 
+Elias Badalov~\cite{Bad26} (December~3, 2026; \href{https://aixiv.online/abs/2612.06107}{aiXiv:2612.06107}) previously stated the three-dimensional bound for every $m\ge1$, sharpness at each index (including as a supremum over smooth connected domains), and strict inequality for connected domains when $m\ge2$. Our work was developed independently and differs in method: whereas the public record of~\cite{Bad26} describes a finite-dimensional Pauli compression for the common centre and an exact interval certificate for three radial form inequalities, our proof uses quaternionic trial fields with a degree argument on $S^3\to GL_{4m}(\R)$, a one-parameter spin--orbit sector lemma (Lemma~\ref{lem:sector}), and a fully analytic proof of the three radial inequalities via sector ground states, a $C^1$-glued Picone comparison function, the first nonzero radial Neumann eigenvalue $\nu^2$, and the partial-fraction bounds of Proposition~\ref{prop:three} (with no computer assistance beyond $4.49<\nu<4.5$). Our Theorem~\ref{thm:main} also states the necessary-and-sufficient splitting characterization \ref{it:a}--\ref{it:c} for equality.
+
 \section*{Verification and Acknowledgments}
 
 The language models Claude Fable 5.2, Claude Opus 5.5, and Gemini 4 Carbon did the heavy lifting on both the proof and the prose; the author claims no mastery of the subject. The proof is not computer-assisted. Its identities and numerical inequalities were independently cross-checked by exact symbolic algebra, high-precision and interval arithmetic, and finite-element spectra; no step of the proof depends on these checks. This note is archived at \url{https://doi.org/10.5281/zenodo.25553818}.
@@ -624,6 +628,9 @@ M.~S.~Ashbaugh and R.~D.~Benguria, \emph{A second proof of the Payne--P\'olya--W
 
 \bibitem{AB93edin}
 M.~S.~Ashbaugh and R.~D.~Benguria, \emph{Isoperimetric bounds for higher eigenvalue ratios for the $n$-dimensional fixed membrane problem}, Proc. Roy. Soc. Edinburgh Sect.~A \textbf{123} (1993), no.~6, 977--985.
+
+\bibitem{Bad26}
+E.~Badalov, \emph{Sharp consecutive Dirichlet eigenvalue ratios in three dimensions}, Figshare preprint (December~3, 2026), \href{https://doi.org/10.6084/m9.figshare.35204221}{doi:10.6084/m9.figshare.35204221}; listed as \href{https://aixiv.online/abs/2612.06107}{aiXiv:2612.06107} (December~17, 2026).
 
 \bibitem{HSZZ26}
 L.-H.~Huang, Z.~Song, Y.~Zhou, and W.~Zou, \emph{On the planar Payne--P\'olya--Weinberger conjecture for ratios of consecutive Dirichlet eigenvalues}, \href{https://arxiv.org/abs/2611.40467}{arXiv:2611.40467} (2026).

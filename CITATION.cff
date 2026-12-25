@@ -7,10 +7,10 @@ authors:
   - given-names: "Linh V. H."
     family-names: "Le"
     orcid: "https://orcid.org/0009-0009-4743-5806"
-abstract: "Payne, Pólya and Weinberger conjectured that for every bounded open set Ω ⊂ ℝ^d and every m ≥ 1 the ratio λ_m+1(Ω)/λ_m(Ω) of consecutive Dirichlet eigenvalues is at most j_d/2,1^2/j_d/2−1,1^2, the value of λ_2/λ_1 for a ball. The cases m ≤ 4 are known in every dimension, and Huang, Song, Zhou and Zou settled the planar case for all m. We prove the conjecture in dimension three for every m ≥ 1 and characterize equality: it holds if and only if Ω splits off a ball whose ground state lies in H_0^1(Ω), while the rest of Ω contributes exactly m − 1 eigenvalues up to the ball's first eigenvalue and none in the following gap. In particular the inequality is strict for connected Ω and m ≥ 2. The proof replaces the complex structure of the planar argument by quaternions: a degree argument on S^3 yields a common centre for quaternion-valued Ashbaugh–Benguria trial fields, and a spin–orbit sector lemma reduces everything to three radial inequalities proved by partial fractions."
+abstract: "Payne, Pólya and Weinberger conjectured that for every bounded open set Ω ⊂ ℝ^d and every m ≥ 1 the ratio λ_m+1(Ω)/λ_m(Ω) of consecutive Dirichlet eigenvalues is at most j_d/2,1^2/j_d/2−1,1^2, the value of λ_2/λ_1 for a ball. The cases m ≤ 4 are known in every dimension, Huang, Song, Zhou and Zou settled the planar case for all m, and Badalov (2026, aiXiv:2612.06107) previously stated the three-dimensional bound for all m using a computer-assisted interval certificate. We give an independent, purely analytic proof of the conjecture in dimension three for every m ≥ 1 and characterize equality: it holds if and only if Ω splits off a ball whose ground state lies in H_0^1(Ω), while the rest of Ω contributes exactly m − 1 eigenvalues up to the ball's first eigenvalue and none in the following gap. In particular the inequality is strict for connected Ω and m ≥ 2. The proof replaces the complex structure of the planar argument by quaternions: a degree argument on S^3 yields a common centre for quaternion-valued Ashbaugh–Benguria trial fields, and a spin–orbit sector lemma reduces everything to three radial inequalities proved by partial fractions."
 license: "Apache-2.0"
 repository-code: "https://github.com/linh-math-proofs/ppw-consecutive-eigenvalue-ratio-dimension-three"
-date-released: "2026-12-24"
+date-released: "2026-12-25"
 doi: "10.5281/zenodo.25553818"
 identifiers:
   - type: doi
